@@ -39,8 +39,24 @@ echo "[start] launching PPB dispatch sync loop"
 ( cd /app/dispatch && exec node loop.mjs ) &
 DISPATCH_PID=$!
 
-trap 'kill $BRIDGE_PID $MCP_PID $GW_PID $DISPATCH_PID 2>/dev/null' TERM INT
-wait -n
+# Downloaded chat media piles up (~2 GB/month) and filled the volume in Dec
+# 2026, which stopped the bridge saving messages. Once a day, delete media
+# files older than MEDIA_RETENTION_DAYS. Only chat subfolders are touched;
+# the databases and token at the top of $STORE_DIR are never matched.
+MEDIA_RETENTION_DAYS="${MEDIA_RETENTION_DAYS:-30}"
+echo "[start] media cleanup: keeping ${MEDIA_RETENTION_DAYS} days"
+(
+  while true; do
+    find "$STORE_DIR" -mindepth 2 -type f -mtime +"$MEDIA_RETENTION_DAYS" -delete 2>/dev/null
+    find "$STORE_DIR" -mindepth 1 -type d -empty -delete 2>/dev/null
+    echo "[cleanup] $(df -h "$DATA_DIR" | awk 'NR==2 {print $5 " of " $2 " used"}')"
+    sleep 86400
+  done
+) &
+CLEANUP_PID=$!
+
+trap 'kill $BRIDGE_PID $MCP_PID $GW_PID $DISPATCH_PID $CLEANUP_PID 2>/dev/null' TERM INT
+wait -n $BRIDGE_PID $MCP_PID $GW_PID $DISPATCH_PID
 echo "[start] a process exited; stopping container so Railway restarts it"
-kill $BRIDGE_PID $MCP_PID $GW_PID $DISPATCH_PID 2>/dev/null
+kill $BRIDGE_PID $MCP_PID $GW_PID $DISPATCH_PID $CLEANUP_PID 2>/dev/null
 exit 1

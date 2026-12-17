@@ -388,7 +388,9 @@ async function confirmAppRequests(sendFailures) {
 // One-off backfills: hand-checked request batches (backfill-*.json next to this
 // file) written once, then recorded in state.backfills_done. Firestore dedupes
 // by message id, so a retry after a failed write can't create duplicates.
-const BACKFILLS = ['backfill-2026-10-27.json']
+const BACKFILLS = ['backfill-2026-10-27.json', 'backfill-2026-12-17.json']
+// Backfills written to the app only, with no "Logged as" replies in WhatsApp.
+const SILENT_BACKFILLS = ['backfill-2026-12-17.json']
 
 async function runBackfills(sendFailures) {
   const state = readState()
@@ -402,7 +404,7 @@ async function runBackfills(sendFailures) {
     const summary = writeBatch(items)
     writeState({ ...readState(), backfills_done: [...done, name] })
     done.push(name)
-    await sendConfirmations(summary, sendFailures)
+    if (!SILENT_BACKFILLS.includes(name)) await sendConfirmations(summary, sendFailures)
     console.log('[dispatch] ' + JSON.stringify({ backfill: name, created: summary.created, duplicates: summary.skipped }))
   }
 }

@@ -1,0 +1,488 @@
+[
+  {
+    "customerName": "Roosevelt Bain",
+    "customerContact": "423-9671",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-07",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A55651E29AB030B218379154400CB295",
+      "text": "Roosevelt Bain-423-9671\n100lb refill",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-07T14:25:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Taste Teas",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-07",
+    "deliveryLocation": "Mason Addition",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A57799E779C83259E939B4ED30DF729D",
+      "text": "Taste Teas -\n100lb refill\nMason Addition",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-07T14:33:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Emmerson Archer",
+    "customerContact": "395-0355",
+    "fuelType": "LPG",
+    "fuelQuantity": "New 120 gal tank fill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-08 by 12 noon",
+    "deliveryLocation": "#67 Jacaranda Street, off Thatch Palm Ave, East Street South (yellow & white)",
+    "directions": "East Street south, pass John Chea #3, 3rd corner right onto Thatch Palm Ave, 1st left Jacaranda Street, about 6th/7th building on the right. Call customer when en route.",
+    "sourceMessage": {
+      "messageId": "A5A7ADCF8D5961E9E1FC2120BFE76F5C",
+      "text": "Customer request a call when we're in route.\nEmmerson Archer- 395-0355\nNew 120 gallon tank fill\nEast Street south corner on the left after you pass John Chea #3. 3rd corner on the right Thatch Palm Ave then 1st left Jacaranda Street about 6/7 building on the right yellow & white #67\n*12 Noon*",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-08T13:33:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Denise Miller (Care Zone and After School Care)",
+    "customerContact": "818-6299",
+    "fuelType": "LPG",
+    "fuelQuantity": "1 x 20lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-08",
+    "deliveryLocation": "Care Zone and After School Care, Palmetto Ave",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A51DBEAD56089DFAFA7B4416EB5E0A4D",
+      "text": "Care Zone and After School Care, Palmetto Ave\nDenise Miller - 818-6299\n1) 20lb refill\nCOD",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-08T14:22:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Yvette Grant",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-14",
+    "deliveryLocation": "Nassau Village",
+    "directions": "Driver Allen knows the location.",
+    "sourceMessage": {
+      "messageId": "A54BE513378C4FB9FF2B48EAA8204485",
+      "text": "My name is Yvette Grant\nGood morning can I get a 100lbs refill Nassau Village Please Ms Sands the driver Allen Knows my location\n100lb refill\nCOD",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-14T13:47:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Grand Hyatt",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "13 x 20lb refill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-14",
+    "deliveryLocation": "Grand Hyatt",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5DE6B3FE1C1D3D8A6E3C316BF921922",
+      "text": "Grand Hyatt\n13 (20lb refill)",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-14T14:11:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Customer (name not given)",
+    "customerContact": "242-556-2629",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-15",
+    "deliveryLocation": "Augusta Street by JCL Haitian shop",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "AC72E9ADF2633A3F077DFF16572328F5",
+      "text": "Augusta street by JCL haitian shop\nSee the shop\n(242) 556-2629\nCod",
+      "sender": "Philip Corey Taylor",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-15T13:25:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Tanya",
+    "customerContact": "448-4589",
+    "fuelType": "LPG",
+    "fuelQuantity": "20lb refill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-15",
+    "deliveryLocation": "Bristol, Gladstone Rd",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5CF0B0A04C50B20C66D03E2F4683E2A",
+      "text": "Tanya 448-4589\n20lb refill @ Bristol Gladstone Rd.",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-15T14:11:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Audric Smith",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "120 gal top up",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-15",
+    "deliveryLocation": "See map pin",
+    "directions": "https://maps.apple/p/KefKDHBcL6tfv2",
+    "sourceMessage": {
+      "messageId": "A5930C01F14DCFA0F3C016012E24929A",
+      "text": "Audric Smith\n120 top up\nhttps://maps.apple/p/KefKDHBcL6tfv2",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-15T17:14:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Jeremy Nutt",
+    "customerContact": "376-2767 / nuttcorp@gmail.com",
+    "fuelType": "LPG",
+    "fuelQuantity": "120 gal top up",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-15",
+    "deliveryLocation": "5 Hillside Road, Winton Heights",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5ED7E86CB68D8D5BDAB4A6CC905623C",
+      "text": "Jeremy Nutt\nnuttcorp@gmail.com\n5 Hillside Road\nWinton Heights\n120 top up\nMr. Nutt 376-2767",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-15T17:15:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Ms. Johnson",
+    "customerContact": "357-9807",
+    "fuelType": "LPG",
+    "fuelQuantity": "1 x new 120 gal tank",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-16",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A579ECF16D30FAD496C6FDE044ED2CB5",
+      "text": "Good morning\n1) New 120 gallon\nMs. Johnson 357-9807",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-16T13:15:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Ricco Bain",
+    "customerContact": "395-5476",
+    "fuelType": "LPG",
+    "fuelQuantity": "20lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-17",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5FFBACD7CD4EEC42F8C34DF8AED3FBE",
+      "text": "Ricco Bain 395-5476\n20lb refill\nCOD",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-17T13:19:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Marie Pierre",
+    "customerContact": "804-4490",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-17 after 1 PM",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A579A4EC414D2F30380A2F1B4A35DB7D",
+      "text": "Marie Pierre 804-4490\n100lb refill after 1:pm\nCOD",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-17T13:28:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Deborah Knowles",
+    "customerContact": "803-5524",
+    "fuelType": "LPG",
+    "fuelQuantity": "20lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-17",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A561D0D7FB1F104459D835BCE4D97746",
+      "text": "Deborah Knowles\n20lbs refill\nCOD\n803-5524",
+      "sender": "PPB Dispatch",
+      "chat": "PPB LPG TEAM",
+      "timestamp": "2026-12-17T13:36:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Keith Mackey",
+    "customerContact": "556-2299",
+    "fuelType": "LPG",
+    "fuelQuantity": "150lb propane (bulk tank)",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-11",
+    "deliveryLocation": "#39 Tower Heights, off Eastern Rd",
+    "directions": "Drive straight to the end, last house on the left, 2-storey coral building #39.",
+    "sourceMessage": {
+      "messageId": "A59CCA4404B6EAF5FAD73E0E786C3F0C",
+      "text": "Mr. Keith Mackey\n556-2299\n150lb propane delivery (bulk tank)\nTower Heights off eastern rd\nDrive straight to end, last house on the left 2 story building painted coral #39",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-11T20:16:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "AFD (Lisa)",
+    "customerContact": "424-2033",
+    "fuelType": "LPG",
+    "fuelQuantity": "50 gal top up",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-11",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A52A8777FD3B4F898CA8D82D2BBD920C",
+      "text": "AFD - 424-2033 Lisa\n50 Gallon top up",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-11T20:18:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Bahamian Cookin",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "120 gal & 50 gal top up",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-11",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5754734690481B339BB044AFF0CE8F9-1",
+      "text": "Bahamian Cookin\n120 & 50 gallon top up",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-11T20:21:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Ms. Kelly (Stir It Up)",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-11",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5754734690481B339BB044AFF0CE8F9-2",
+      "text": "Ms. Kelly - Stir It up\n100lb refill",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-11T20:21:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Eco Wash",
+    "customerContact": "Not specified",
+    "fuelType": "LPG",
+    "fuelQuantity": "500 gal top up",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-11",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5754734690481B339BB044AFF0CE8F9-3",
+      "text": "Eco Wash 500gal Top Up",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-11T20:21:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Denesia Lundy",
+    "customerContact": "819-5440 / denesialundy22@gmail.com",
+    "fuelType": "LPG",
+    "fuelQuantity": "New 20lb tank purchase",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-12",
+    "deliveryLocation": "Not specified",
+    "directions": "Apartment pink with white trim, customer is at the back.",
+    "sourceMessage": {
+      "messageId": "A5A8F7F5C393E137FBB2CB886B8AF2DA",
+      "text": "Good morning\nDenesia Lundy\ndenesialundy22@gmail.com\nNew tank purchase 20lbs\n8195440\nApt color pink trim white im to the back",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-12T13:47:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Peter Medford",
+    "customerContact": "805-1143",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-12 (rescheduled to 12/13 AM)",
+    "deliveryLocation": "125 Oceanview Drive, Westridge",
+    "directions": "https://maps.app.goo.gl/W2nJ3xnUAMhrGrMV6",
+    "sourceMessage": {
+      "messageId": "A564FB8F9DC0746E8ABBF880F7CF3028",
+      "text": "Peter Medford\n125 Oceanview Drive\nWestridge\nCell 8051143\n(Rescheduled to 12/13 morning; map: https://maps.app.goo.gl/W2nJ3xnUAMhrGrMV6)",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-12T15:07:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Customer (name not given)",
+    "customerContact": "242-819-0288",
+    "fuelType": "LPG",
+    "fuelQuantity": "100lb refill",
+    "chargePayment": "COD",
+    "dateRequested": "2026-12-12",
+    "deliveryLocation": "Opulent Drive",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "AC6ACC0D404E4858403E02551F96F7F1",
+      "text": "100lb refill\nOpulent drive\n+1 (242) 819-0288\nCod",
+      "sender": "Philip Corey Taylor",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-12T17:10:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Tiffany Archer",
+    "customerContact": "428-3934",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-13",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A53A92EBAA5A597D6121E6231B1A99E1",
+      "text": "Tiffany archer\n428-3934",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-13T12:30:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Shaketra Roxbury",
+    "customerContact": "466-7409 / shaketratroxbury@gmail.com",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-13",
+    "deliveryLocation": "64b Third Street, Coconut Grove",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5961A7E9396DD718B52C3DFB22AD095",
+      "text": "Shaketra Roxbury\nThird street coconut grove 64b\nshaketratroxbury@gmail.com\n4667409\n(Later: No delivery.)",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-13T14:41:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Winifred Bartlette",
+    "customerContact": "805-6628",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-13",
+    "deliveryLocation": "Not specified",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A586F60F2EE4BF47CB994E32B199C5A2",
+      "text": "WINIFRED Bartlette\n8056628",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-13T14:54:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Mix It Up Chicken",
+    "customerContact": "395-7607",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-13",
+    "deliveryLocation": "Market & Young Street",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A5ED95A0B180A6DC6659BA1135111B6F",
+      "text": "Name Mix It Up Chicken\nLocation Market &Young Street\n3957607",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-13T15:03:00.000Z",
+      "hasAttachment": false
+    }
+  },
+  {
+    "customerName": "Sanchez Wilson",
+    "customerContact": "Sanchezstovell@gmail.com",
+    "fuelType": "LPG",
+    "fuelQuantity": "Not specified",
+    "chargePayment": "Not specified",
+    "dateRequested": "2026-12-13 (postponed to 12/14)",
+    "deliveryLocation": "House #6",
+    "directions": "Not specified",
+    "sourceMessage": {
+      "messageId": "A500FF3CCE258122BE60EFD2FBAD84E9",
+      "text": "Sanchez wilson\nSanchezstovell@gmail.com\nHouse #6\n(Later: delivery postponed to tomorrow)",
+      "sender": "PPB Dispatch",
+      "chat": "PPB WEEKEND TEAM",
+      "timestamp": "2026-12-13T17:39:00.000Z",
+      "hasAttachment": false
+    }
+  }
+]

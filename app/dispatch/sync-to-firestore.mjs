@@ -93,7 +93,7 @@ if ((!SERVICE_ACCOUNT && !USE_BOT) || !FIREBASE_PROJECT_ID) {
 
 const mode = process.argv[2]
 if (!mode) {
-  console.error('Usage: node sync-to-firestore.mjs <path-to-items.json> | --pending-app-confirmations | --mark-confirmed <docId...>')
+  console.error('Usage: node sync-to-firestore.mjs <path-to-items.json> | --pending-app-confirmations | --mark-confirmed <docId...> | --list-since <YYYY-MM-DD>')
   process.exit(1)
 }
 
@@ -277,6 +277,26 @@ async function run() {
   if (mode === '--pending-app-confirmations') {
     const items = await queryPendingAppConfirmations(idToken)
     console.log(JSON.stringify(items))
+    return
+  }
+
+  // Read-only: requests created on or after a date (any source), for checking
+  // what's already in the app before a backfill.
+  if (mode === '--list-since') {
+    const since = process.argv[3] || '1970-01-01'
+    const url = `https://firestore.googleapis.com/v1/projects/${FIREBASE_PROJECT_ID}/databases/(default)/documents:runQuery`
+    const resp = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${idToken}` },
+      body: JSON.stringify({ structuredQuery: { from: [{ collectionId: 'dispatchRequests' }] } }),
+    })
+    if (!resp.ok) throw new Error(`Query failed: ${resp.status} ${await resp.text()}`)
+    const rows = (await resp.json()).filter((r) => r.document).map((r) => {
+      const f = fromFirestoreFields(r.document.fields ?? {})
+      const created = String(f.createdAt ?? r.document.createTime)
+      return [created.slice(0, 16), f.refNumber, f.customerName, f.fuelQuantity, f.createdBy, f.sourceMessage?.chat ?? 'app'].join(' | ')
+    }).filter((line) => line >= since).sort()
+    console.log(rows.join('\n'))
     return
   }
 
